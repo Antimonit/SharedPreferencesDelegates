@@ -6,7 +6,7 @@ orbs:
 jobs:
   build:
     docker:
-      - image: cimg/android:2026.11
+      - image: cimg/android:2026.12
     resource_class: medium
     working_directory: ~/repo/shared-preferences-delegates
     environment:
